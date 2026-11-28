@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#ffffff;--card:#ffffff;--card2:#f3f3f2;--line:#e3e3e0;--tx:#141414;--mut:#6a6a68;--ac:#39424a;--acbg:#eceff1;--red:#d0121b;--red2:#a30d14;--redbg:#fdeaea;--G:#1d5fd1;--G2:#7aa7ec;--B:#6f4222;--B2:#b08968;--acc:var(--red);--acc2:var(--red2);--good:#1a7f37;--bad:#b3121a;--warn:#8a5a00;--warnbg:#fff3d1;--n1:#6b46c1;--n2:#b0246f;--n3:#527a0a;--n4:#0f766e}
+:root{--bg:#ffffff;--card:#ffffff;--card2:#f3f3f2;--line:#e3e3e0;--tx:#141414;--mut:#6a6a68;--ac:#39424a;--acbg:#eceff1;--red:#d0121b;--red2:#a30d14;--redbg:#fdeaea;--G:#1d5fd1;--G2:#7aa7ec;--B:#6f4222;--E:#c2410c;--B2:#b08968;--acc:var(--red);--acc2:var(--red2);--good:#1a7f37;--bad:#b3121a;--warn:#8a5a00;--warnbg:#fff3d1;--n1:#6b46c1;--n2:#b0246f;--n3:#527a0a;--n4:#0f766e}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.45 Inter,system-ui,sans-serif}
 #app{max-width:480px;margin:0 auto;padding:env(safe-area-inset-top) 14px calc(24px + env(safe-area-inset-bottom))}
@@ -128,7 +128,6 @@ textarea{resize:vertical}
 .asalto{padding:7px 0;border-bottom:1px solid var(--line);font-size:13.5px}
 .asalto:last-child{border:0}
 .pqs{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
-.pqf{display:flex;gap:8px;margin-top:4px}.pqf input{flex:1}.pqf .btn{flex-shrink:0}
 .keyd{list-style:none;padding:0;margin:0} .keyd li{padding:6px 0;border-bottom:1px solid var(--line)} .keyd li:last-child{border:0} .keyd b{display:inline-block;min-width:80px;color:var(--red2)}
 .et.cur{border-color:var(--ac);border-width:2px}
 .et .sc-h{padding:0}
@@ -178,6 +177,48 @@ sup{color:var(--mut)}
 #tip{position:fixed;z-index:30;background:#141414;color:#fff;font-size:12.5px;font-weight:500;padding:7px 10px;border-radius:9px;pointer-events:none;opacity:0;transition:opacity .15s;box-shadow:0 4px 14px rgba(0,0,0,.25)}
 #tip.on{opacity:1}
 
+/* Edu */
+.ed-hero{border-left:4px solid var(--E)}
+.ed-hero .big-n small{font-size:14px;color:var(--mut)}
+.ed-week{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin:8px 0 4px}
+.ed-d{background:var(--card2);border-radius:8px;text-align:center;padding:4px 0;font-size:11px;color:var(--mut)}
+.ed-d b{display:block;font-size:15px;line-height:1.3;color:var(--mut)}
+.ed-d.on{background:#fdeee6;color:var(--E)}
+.ecats{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;margin:8px 0}
+.ecat{border:1px solid var(--line);background:var(--card2);border-radius:10px;padding:7px 4px;font-size:12.5px;font-weight:700;cursor:pointer;color:var(--tx);display:flex;flex-direction:column;align-items:center;gap:2px}
+.ecat span{font-size:18px}
+.ecat.on{background:var(--E);border-color:var(--E);color:#fff}
+.ed-it{border-left:4px solid var(--E);padding:10px 12px}
+.ed-it .chips{margin-top:6px}
+
+/* Barra del corredor */
+.trk{margin-top:8px}
+.trk-bar{position:relative;height:8px;background:#e7e5e0;border-radius:6px;margin:14px 14px 0 4px}
+.trk-fill{position:absolute;left:0;top:0;bottom:0;background:linear-gradient(90deg,#9fd8ae,var(--good));border-radius:6px}
+.trk-run{position:absolute;top:-17px;font-size:20px;line-height:1;transform:translateX(-50%) scaleX(-1);transition:left .6s}
+.trk-flag{position:absolute;right:-12px;top:-14px;font-size:16px;line-height:1}
+.trk-l{display:flex;justify-content:space-between;font-size:11px;color:var(--mut);margin-top:4px}
+.trk-l span:nth-child(2){font-weight:700;color:var(--tx)}
+
+/* Sesión detallada */
+.tline{display:flex;flex-wrap:wrap;gap:5px;margin:4px 0 2px}
+.tline span{background:var(--card2);border-radius:8px;padding:3px 8px;font-size:12px;color:var(--mut)}
+.tline span:first-child{background:var(--acbg);color:var(--tx)}
+.xl,.blk .xl{list-style:none;padding:0;margin:6px 0 0}
+.xl li{margin:0}
+.xh{font-weight:800;font-size:12.5px;color:var(--tx);margin:12px 0 4px!important;padding-top:8px;border-top:1px dashed var(--line)}
+.xl .xh:first-child{border-top:0;padding-top:0;margin-top:4px!important}
+.xi{background:var(--card2);border-radius:10px;padding:8px 10px;margin:5px 0!important}
+.xr{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.xr b{font-size:14.5px}
+.xd{font:800 16px/1.15 'Barlow Condensed',sans-serif;color:var(--tx);text-align:right;white-space:normal}
+.xrest{font-size:12px;color:var(--ac);font-weight:700;margin-top:2px}
+.xs{font-size:12.5px;color:var(--mut);margin-top:2px;line-height:1.35}
+.nt{font-size:13px;color:var(--mut);margin:6px 2px!important;line-height:1.4}
+.med{background:#e9f5ec;color:#14532d;border-radius:10px;padding:8px 10px;margin-top:10px;font-size:13px;line-height:1.4}
+.calc{background:var(--card2);border-radius:10px;padding:8px 10px;margin-top:6px}
+.calc-r{display:flex;gap:6px;margin:6px 0 4px}.calc-r input{flex:1;min-width:0}.calc-r .btn{flex-shrink:0}
+
 /* Menú */
 .hr{display:flex;gap:6px;align-items:center;flex-shrink:0}
 .top .row.sb{gap:6px;flex-wrap:nowrap}
@@ -191,6 +232,7 @@ sup{color:var(--mut)}
 .drawer button{display:flex;align-items:center;gap:10px;background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:11px 12px;font-weight:700;font-size:14px;color:var(--tx);cursor:pointer}
 .drawer button svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .drawer .on{background:var(--ac);border-color:var(--ac);color:#fff}
+.pqf{display:flex;gap:8px;margin-top:4px}.pqf input{flex:1}.pqf .btn{flex-shrink:0}
 .lvs{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin-top:10px}
 .lvb{border:2px solid var(--c);background:#fff;border-radius:10px;padding:9px 0;font-weight:700;font-size:13px;cursor:pointer;color:var(--tx)}
 .lvb.on{background:var(--c);color:#fff}
@@ -269,8 +311,8 @@ const MON = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct
 const NCYC = 13;
 const RACE_DI = 194; // sáb 5 jun 2027
 const RACEWEEK_DI = 189; // lun 31 may 2027
-const NAMES = { G: 'Goncas', B: 'Borja' };
-const PINS = { G: '2003', B: '2005' };
+const NAMES = { G: 'Goncas', B: 'Borja', E: 'Edu' };
+const PINS = { G: '2003', B: '2005', E: '0000' };
 const OTHER = { G: 'B', B: 'G' };
 const SIDS = ['s1', 's2', 's3', 's4', 's5', 's6', 's7'];
 const DEF_DAYS = { s1: 1, s2: 3, s3: 5, s4: 7, s5: 9, s6: 11, s7: 13 };
@@ -368,7 +410,7 @@ function params(p, doc) {
       if (typeof x === 'number' && x >= 0) o[k] = x;
     }
   }
-  if (L['t:t3'] && typeof L['t:t3'].v === 'number') o.dp = L['t:t3'].v;
+  if (L['t:t3'] && typeof L['t:t3'].v === 'number') o.dp = clamp(L['t:t3'].v, 80, 1000);
   o.real = { t5k: !!L['t:t1'], fuerza: !!L['t:t2'], dp: !!L['t:t3'] };
   return o;
 }
@@ -382,34 +424,70 @@ function effV(ses, r) {
 }
 function paceP(pr, c) { return Math.round(pr.t5k / 5) - Math.min(26, 2 * (c - 1)); }
 
+/* ===== Formato de los ejercicios =====
+   main = lista de: {h:'Bloque'} (título), X(ejercicio, dosis, descanso, cómo se hace) o texto suelto (nota). */
+function X(e, d, r, how) { return { e, d: d || '', r: r || '', how: how || '' }; }
+// Desnivel en cinta: la cinta mide la distancia recorrida; el desnivel es distancia × seno del ángulo.
+function dplusCinta(km, pend) { const g = pend / 100; return Math.round(km * 1000 * g / Math.sqrt(1 + g * g)); }
+function kmh(secPerKm) { return (3600 / secPerKm).toFixed(1).replace('.', ','); }
+function cintaTxt(m) { return `${String(Math.round(m / 119 * 10) / 10).replace('.', ',')} km al 12 % o ${String(Math.round(m / 148 * 10) / 10).replace('.', ',')} km al 15 %`; }
+
 /* ===== Semana de prueba ===== */
 const TESTS = ['t1', 't2', 't3'];
 const TEST_DAYS = { t1: 1, t2: 3, t3: 6 };
 function T(sid) {
-  if (sid === 't1') return { sid, n: 'Test 5 km', k: 'Prueba', mn: 40, m: 'time', tgt: null, km: 5, unit: 'tiempo total (m:ss)',
-    cal: '10 min de trote muy suave + movilidad de tobillos y cadera + 3 progresivos de 80 m.',
-    main: ['5 km a tope pero REGULAR: el primer km no más rápido que el resto.', 'Llano: pista, parque o cinta al 1 %.', 'Apunta el tiempo total. De aquí salen todos tus ritmos.'],
-    cool: '10 min andando + estirar gemelos, cuádriceps e isquios.', eff: '9/10' };
-  if (sid === 't2') return { sid, n: 'Test de fuerza', k: 'Prueba', mn: 45, m: 'multi', tgt: null, unit: 'marcas',
-    cal: '5 min de trote o comba, círculos de brazos, 10 sentadillas, 5 flexiones suaves.',
-    main: ['Flexiones máximas seguidas (pecho al suelo, cuerpo recto). Descanso 3 min.', 'Sentadillas en 1 minuto (muslo paralelo al suelo). Descanso 3 min.', 'Dominadas máximas (si 0, pon 0). Descanso 3 min.', 'Colgado en barra: segundos máximos. Descanso 3 min.', 'Plancha: segundos máximos. Descanso 3 min.', '30 burpees contra reloj (pecho al suelo y salto).'],
-    cool: '6 min de estiramientos de hombros, pecho y piernas.', eff: '9/10' };
-  return { sid, n: 'Test de subida', k: 'Prueba', mn: 50, m: 'dplus', tgt: null, unit: 'metros subidos en 30 min',
-    cal: '10 min andando rápido o trote suave.',
-    main: ['30 min subiendo SIN PARAR al ritmo más fuerte que puedas mantener.', 'Cinta: pendiente 10–15 %, andando rápido (la cinta te da los metros).', 'Escaleras: cuenta pisos (1 piso ≈ 3 m).', 'Cuesta: repite la cuesta y mide con el reloj o el móvil.', 'Si podéis ir al monte, mejor: apunta el desnivel en 30 min de subida.'],
-    cool: 'Baja andando con control + estirar gemelos y cuádriceps.', eff: '8/10' };
+  if (sid === 't1') return { sid, n: 'Test 5 km', k: 'Prueba', mn: 45, calMin: 12, coolMin: 8, m: 'time', tgt: null, km: 5, unit: 'tiempo total (m:ss)',
+    cal: '8 min de trote muy suave. Movilidad: 10 círculos de tobillo y 10 balanceos de pierna por lado. 3 progresivos de 80 m (acelera hasta un 80 % y vuelve andando).',
+    main: [
+      X('5 km a tope y regulares', '5 km', '', 'Ritmo duro pero constante: el primer km NO más rápido que los demás. Acelera solo en el último km.'),
+      'Referencia: a 5:30/km son 27:30; a 6:00/km, 30:00.',
+      'Dónde: llano. Pista (12,5 vueltas), parque o cinta al 1 % (en cinta: 11 km/h = 5:27/km; 10 km/h = 6:00/km).'],
+    cool: '5 min andando + estirar gemelos, cuádriceps e isquios (30 s cada uno).',
+    med: 'El tiempo total de los 5 km. Si al final no fueron 5 km exactos, pon los km reales y la app lo convierte a 5 km.',
+    eff: '9/10' };
+  if (sid === 't2') return { sid, n: 'Test de fuerza', k: 'Prueba', mn: 55, calMin: 8, coolMin: 7, m: 'multi', tgt: null, unit: 'marcas',
+    cal: '3 min de comba o trote, 10 círculos de brazos adelante y atrás, 10 sentadillas sin peso, 5 flexiones suaves, 2 colgados de 10 s.',
+    main: [
+      { h: 'Parte 1 · Las 6 pruebas (≈25 min). Descanso 3 min entre pruebas' },
+      X('Flexiones', 'máximo seguidas', '3 min', 'Pecho a un puño del suelo, cuerpo recto de cabeza a talones. Cuenta solo las completas; acaba cuando pares más de 2 s.'),
+      X('Sentadillas', '1 minuto', '3 min', 'Muslo paralelo al suelo y subir del todo. Cuenta cuántas haces en 60 s.'),
+      X('Dominadas', 'máximo', '3 min', 'Desde brazos estirados hasta barbilla por encima de la barra, sin balanceo. Si no sale ninguna, pon 0.'),
+      X('Colgado en barra', 'máximo (segundos)', '3 min', 'Brazos estirados y hombros activos. Para el reloj cuando te sueltes.'),
+      X('Plancha', 'máximo (segundos)', '3 min', 'Antebrazos y puntas de pie, cadera alineada. Para cuando la cadera caiga.'),
+      X('30 burpees', 'contra reloj', '', 'Pecho al suelo y salto con palmada arriba. Para el reloj en el 30.'),
+      { h: 'Parte 2 · Bloque complementario (≈15 min, no se apunta)' },
+      'Hazlo en circuito: 3 vueltas, 90 s de descanso al final de cada vuelta.',
+      X('Zancadas alternas', '12 por pierna', '', 'Rodilla de atrás casi al suelo; tronco recto.'),
+      X('Remo con mochila o mancuerna', '10 por brazo', '', '8–10 kg. Espalda plana, tira del codo hacia la cadera.'),
+      X('Puente de glúteo', '15', '', 'Tumbado, sube la cadera apretando glúteo 1 s arriba.'),
+      X('Sujetar mochila al pecho', '30 s', '', '8–10 kg abrazada (simula el cubo de arena). Sin encorvarte.'),
+      X('Superman', '30 s', '', 'Boca abajo, brazos y piernas levantados a la vez.')],
+    cool: '7 min de estiramientos: pecho, hombros, dorsales, antebrazos, cuádriceps e isquios (30 s cada uno).',
+    med: 'Las 6 marcas de la parte 1. Con ellas se calculan las series y repeticiones de todas tus sesiones de fuerza.',
+    eff: '9/10 en las pruebas' };
+  return { sid, n: 'Test de subida', k: 'Prueba', mn: 50, calMin: 10, coolMin: 10, m: 'dplus', tgt: null, unit: 'metros de desnivel en 30 min',
+    cal: '10 min andando rápido o trote suave en llano.',
+    main: [
+      X('Subida continua', '30 min sin parar', '', 'Al ritmo más fuerte que puedas mantener los 30 min. Andando rápido vale (es lo que harás en Andorra).'),
+      { h: 'Dónde y cómo medirlo' },
+      X('Cinta', '10–15 % de pendiente', '', 'Andando rápido sin agarrarte. Al acabar apunta los km y el % y usa la calculadora del registro. OJO: 3 km al 15 % ≈ 445 m de desnivel, no 3.000.'),
+      X('Escaleras', 'pisos × 3 m', '', 'Cuenta los pisos que subes. Baja en ascensor o andando suave (no cuenta).'),
+      X('Cuesta o monte', 'reloj o app', '', 'Repite la cuesta y mira el desnivel positivo en el reloj, Strava o similar.')],
+    cool: 'Baja andando con control 5 min + estirar gemelos y cuádriceps.',
+    med: 'Solo los metros de desnivel ganados en los 30 min. Lo normal está entre 200 y 600 m.',
+    eff: '8/10' };
 }
 
 /* ===== Semana de carrera ===== */
 const RSIDS = ['r1', 'r2', 'r3'];
 const R_DAYS = { r1: 1, r2: 3, r3: 4 };
 function RS(sid) {
-  if (sid === 'r1') return { sid, n: 'Rodaje suave', k: 'Cardio', mn: 30, m: 'none', unit: '',
-    cal: '5 min andando.', main: ['25 min de trote muy suave, sin mirar el ritmo.'], cool: 'Estirar suave.', eff: '3/10' };
-  if (sid === 'r2') return { sid, n: 'Activación', k: 'Híbrido', mn: 30, m: 'none', unit: '',
-    cal: '10 min de trote suave.', main: ['4 × 1 min de cuesta a ritmo vivo, bajando andando.', '10 burpees tranquilos y 2 × 15 s colgado.'], cool: '5 min andando.', eff: '5/10' };
-  return { sid, n: 'Soltar piernas', k: 'Cardio', mn: 20, m: 'none', unit: '',
-    cal: '—', main: ['15 min de trote muy suave + movilidad.', 'Prepara la mochila de la carrera.'], cool: '—', eff: '2/10' };
+  if (sid === 'r1') return { sid, n: 'Rodaje suave', k: 'Cardio', mn: 30, calMin: 5, coolMin: 5, m: 'none', unit: '',
+    cal: '5 min andando.', main: [X('Trote muy suave', '20 min', '', 'Sin mirar el ritmo. Tienes que poder hablar sin problema.')], cool: '5 min andando y estirar suave.', eff: '3/10' };
+  if (sid === 'r2') return { sid, n: 'Activación', k: 'Híbrido', mn: 30, calMin: 10, coolMin: 5, m: 'none', unit: '',
+    cal: '10 min de trote suave.', main: [X('Cuestas cortas', '4 × 1 min', 'bajar andando', 'A ritmo vivo, no a tope.'), X('Burpees', '10 tranquilos', '', ''), X('Colgado', '2 × 15 s', '60 s', '')], cool: '5 min andando.', eff: '5/10' };
+  return { sid, n: 'Soltar piernas', k: 'Cardio', mn: 20, calMin: 0, coolMin: 5, m: 'none', unit: '',
+    cal: '—', main: [X('Trote muy suave', '15 min', '', 'Y luego movilidad de cadera y tobillos.'), 'Prepara la mochila de la carrera.'], cool: '—', eff: '2/10' };
 }
 
 /* ===== Ajuste automático según lo que vais haciendo ===== */
@@ -466,115 +544,149 @@ function S(c, sid, p, doc, ad) {
   let o;
   if (sid === 's1') {
     const km = [3, 3.5, 3, 4, 4.5, 5, 4, 5, 5.5, 4.5, 6, 6, 4][c - 1];
-    const tgt = P + 65;
-    o = { n: 'Carrera suave', k: 'Cardio', m: 'pace', tgt, km, unit: 'ritmo medio por km (m:ss)', mn: Math.round(km * tgt / 60) + 17,
+    const tgt = P + 65, hang = st >= 2 && st <= 4;
+    const main = [
+      X('Carrera continua', `${String(km).replace('.', ',')} km a ${fmt(tgt)}/km`, 'sin pausas', `Ritmo de charla: tienes que poder decir frases enteras. En cinta: ${kmh(tgt)} km/h.`),
+      X('Técnica', 'todo el rato', '', 'Zancada corta, el pie cae debajo de la cadera, hombros sueltos, mirada al frente.'),
+      st >= 3 ? 'Busca un recorrido con alguna cuesta y súbela sin parar.' : 'Si puedes, por tierra o parque: menos impacto.',
+      X('Progresivos', '4 × 80 m', '60 s andando', 'Al acabar la carrera. Acelera poco a poco hasta un 80 %, sin esprintar. Mejoran la zancada.')];
+    if (hang) main.push(X('Colgados en barra', '3 × máximo', '60 s', 'Con las piernas cansadas, en una barra de parque: así llega el agarre en carrera.'));
+    o = { n: 'Carrera suave', k: 'Cardio', m: 'pace', tgt, km, unit: 'ritmo medio por km (m:ss)', mn: Math.round(km * tgt / 60) + 8 + 6 + (hang ? 7 : 4), calMin: 8, coolMin: 6,
       cal: '5 min andando rápido + 3 min de trote muy suave. Movilidad: 10 círculos de tobillo y cadera por lado y 10 balanceos de pierna.',
-      main: [`${String(km).replace('.', ',')} km seguidos a ${fmt(tgt)}/km.`, 'Ritmo de charla: si no puedes decir frases enteras, afloja.', 'Zancada corta, hombros sueltos, mirada al frente.',
-        st >= 3 ? 'Busca un recorrido con alguna cuesta y súbela sin parar.' : 'Si puedes, por tierra o parque (menos impacto).',
-        ...(st >= 2 && st <= 4 ? ['Al acabar, sin descansar: 3 colgados al máximo en una barra de parque (agarre con las piernas cansadas, como en carrera).'] : [])],
-      cool: '5 min andando + estirar gemelos, cuádriceps e isquios (30 s por grupo).', eff: '4–5/10' };
+      main, cool: '5 min andando + estirar gemelos, cuádriceps e isquios (30 s cada uno).',
+      med: 'El ritmo medio por km (tiempo total ÷ km). Si hiciste otros km, ponlos y la app lo ajusta.', eff: '4–5/10' };
   } else if (sid === 's2') {
     const sets = dl ? 3 : st === 5 ? 2 : 4;
     const hg = Math.max(10, Math.round(Math.min(60, Math.round(pr.colg * 0.6) + 3 * g) * fx('s2')));
-    const tiron = st === 1 ? ['Remo invertido bajo una mesa o barra baja 3×8 (cuerpo recto), 75 s.']
-      : st === 2 ? ['Dominadas negativas 4×3: subir con salto y bajar en 4 s, 90 s.']
-      : [`Dominadas ${Math.max(3, pr.dom + 2)} series al máximo (si no salen, negativas), 2 min.`, 'Colgado con toalla 3×15 s (simula la cuerda), 60 s.'];
-    const main = [`Colgado activo en barra ${sets}×${hg} s: hombros abajo, sin balancearse. Descanso 90 s.`, ...tiron,
-      'Remo con mancuerna o mochila 4×10 por lado, 75 s.', 'Curl de bíceps 3×12, 60 s (la cuerda y las cargas lo agradecen).',
-      `Peso muerto rumano 3×10 con ${st === 1 ? 'mancuernas o mochila' : 'mochila de 10–12 kg o mancuernas'}, 90 s.`];
-    if (st >= 2) main.push('Bajar del escalón LENTO (3 s) 3×8 por pierna: prepara las bajadas.');
-    main.push(st >= 3 ? 'Hollow hold 3×20 s.' : 'Dead bug 3×8 por lado.', `Agarre final: paseo del granjero 3×30 m con ${st === 1 ? (B ? 8 : 10) : st === 2 ? (B ? 12 : 15) : (B ? 15 : 20)} kg por mano (o garrafas).`);
-    o = { n: 'Fuerza A · espalda, bíceps y agarre', k: 'Fuerza', m: 'reps', tgt: sets * hg, unit: 'segundos totales colgado', mn: 55,
-      cal: '5 min de remo, bici o trote suave, círculos de brazos, 2×12 aperturas con goma, 2×5 colgados de 10 s.',
-      main, cool: '6 min de estiramientos: dorsales, bíceps, antebrazos (muñecas arriba y abajo), isquios.', eff: '7/10 con 2 repeticiones en reserva' };
+    const kg = st === 1 ? (B ? 8 : 10) : st === 2 ? (B ? 12 : 15) : (B ? 15 : 20);
+    const main = [{ h: 'Bloque 1 · Agarre y tirón (≈15 min)' },
+      X('Colgado activo en barra', `${sets} × ${hg} s`, '90 s', 'Brazos estirados, hombros lejos de las orejas, sin balancearte. Es la marca que apuntas.')];
+    if (st === 1) main.push(X('Remo invertido', '3 × 8', '75 s', 'Bajo una mesa firme o barra baja. Cuerpo recto como una tabla, lleva el pecho a la barra.'));
+    else if (st === 2) main.push(X('Dominadas negativas', '4 × 3', '90 s', 'Sube con un salto y baja en 4 s contando, hasta brazos estirados.'));
+    else main.push(X('Dominadas', `${Math.max(3, pr.dom + 2)} series al máximo`, '2 min', 'Sin balanceo. Cuando no salgan más, termina la serie con 2 negativas.'),
+      X('Colgado con toalla', '3 × 15 s', '60 s', 'Toalla sobre la barra, agárrala con las dos manos: simula la cuerda.'));
+    main.push({ h: 'Bloque 2 · Espalda y brazos (≈15 min)' },
+      X('Remo con mancuerna o mochila', '4 × 10 por brazo', '75 s', 'Mano y rodilla en un banco, espalda plana. Tira del codo hacia la cadera y baja lento.'),
+      X('Curl de bíceps', '3 × 12', '60 s', 'Codos pegados al cuerpo y sin balancear. Mancuernas, garrafas o mochila.'),
+      { h: 'Bloque 3 · Cadena posterior y abdomen (≈12 min)' },
+      X('Peso muerto rumano', '3 × 10', '90 s', `${st === 1 ? 'Mancuernas o mochila' : 'Mochila de 10–12 kg o mancuernas'}. Rodillas casi rectas, cadera atrás, espalda recta; baja hasta media tibia.`));
+    if (st >= 2) main.push(X('Bajada lenta de escalón', '3 × 8 por pierna', '60 s', 'Baja en 3 s con la rodilla alineada con el pie. Prepara las bajadas de Andorra.'));
+    main.push(st >= 3 ? X('Hollow hold', '3 × 20 s', '45 s', 'Tumbado, lumbar pegada al suelo, piernas y hombros levantados.') : X('Dead bug', '3 × 8 por lado', '45 s', 'Tumbado boca arriba, estira brazo y pierna contrarios sin despegar la lumbar.'),
+      { h: 'Final · Agarre (≈5 min)' },
+      X('Paseo del granjero', '3 × 30 m', '60 s', `${kg} kg en cada mano (garrafas, mancuernas o bolsas). Hombros atrás y paso corto.`));
+    o = { n: 'Fuerza A · espalda, bíceps y agarre', k: 'Fuerza', m: 'reps', tgt: sets * hg, unit: 'segundos totales colgado', mn: 60, calMin: 8, coolMin: 6,
+      cal: '5 min de remo, bici o trote suave. Círculos de brazos, 2 × 12 aperturas con goma (o brazos), 2 colgados de 10 s.',
+      main, cool: '6 min de estiramientos: dorsales, bíceps, antebrazos (muñecas arriba y abajo) e isquios.',
+      med: `La suma de segundos colgado del bloque 1 (por ejemplo ${sets} × ${hg} s = ${sets * hg}).`, eff: '7/10, terminando cada serie con 2 repeticiones en reserva' };
   } else if (sid === 's3') {
-    if (st === 1) {
-      const n = { 1: 5, 2: 6, 3: 4 }[c], tgt = Math.round((P - 15) * 0.4);
-      o = { n: `Series ${n}×400 m`, k: 'Cardio', m: 'rep', tgt, repKm: 0.4, unit: 'tiempo medio por serie (m:ss)', mn: 45,
-        cal: '10 min de trote suave, 3 progresivos de 80 m, skipping y talones al glúteo 2×20 m.',
-        main: [`${n}×400 m en ${fmt(tgt)} cada una. Recuperación 90 s andando.`, 'La última igual de rápida que la primera, no más.', 'Pista, parque llano o cinta al 1 %.'],
-        cool: '8 min de trote muy suave + estirar gemelos y cadera.', eff: '8/10. Si la 3.ª ya revienta, saliste demasiado rápido.' };
-    } else if (st === 2) {
-      const n = { 4: 4, 5: 5, 6: 6, 7: 3 }[c], tgt = Math.round((P - 10) * 0.8);
-      o = { n: `Series ${n}×800 m`, k: 'Cardio', m: 'rep', tgt, repKm: 0.8, unit: 'tiempo medio por serie (m:ss)', mn: 50,
-        cal: '10 min de trote suave, 3 progresivos de 80 m, skipping 2×20 m.',
-        main: [`${n}×800 m en ${fmt(tgt)} cada una. Recuperación 2 min trotando muy suave.`, 'Ritmo constante: mejor quedarse corto en la primera.'],
-        cool: '8 min de trote muy suave + estirar.', eff: '8/10' };
+    if (st === 1 || st === 2) {
+      const n = st === 1 ? { 1: 5, 2: 6, 3: 4 }[c] : { 4: 4, 5: 5, 6: 6, 7: 3 }[c];
+      const dist = st === 1 ? 400 : 800, rk = dist / 1000, tgt = Math.round((P - (st === 1 ? 15 : 10)) * rk), rec = st === 1 ? '90 s andando' : '2 min trotando muy suave';
+      o = { n: `Series ${n} × ${dist} m`, k: 'Cardio', m: 'rep', tgt, repKm: rk, unit: 'tiempo medio por serie (m:ss)', mn: Math.round(n * (tgt + (st === 1 ? 90 : 120)) / 60) + 12 + 8, calMin: 12, coolMin: 8,
+        cal: '10 min de trote suave. Skipping y talones al glúteo 2 × 20 m. 3 progresivos de 80 m.',
+        main: [X('Series', `${n} × ${dist} m en ${fmt(tgt)}`, rec, `Es ritmo de ${fmt(Math.round(tgt / rk))}/km (en cinta, ${kmh(tgt / rk)} km/h al 1 %).`),
+          'La última igual de rápida que la primera, no más. Si la 3.ª ya revienta, saliste demasiado rápido.',
+          'Dónde: pista (1 vuelta = 400 m), parque llano medido con el reloj, o cinta.'],
+        cool: '8 min de trote muy suave + estirar gemelos y cadera.',
+        med: `El tiempo medio de cada serie: suma los tiempos y divide entre ${n}.`, eff: '8/10' };
     } else if (st <= 4) {
       const [n, mins] = { 8: [4, 3], 9: [5, 3], 10: [3, 3], 11: [5, 4], 12: [6, 4] }[c];
-      o = { n: `Cuestas largas ${n}×${mins} min`, k: 'Cardio y piernas', m: 'reps', tgt: n, unit: 'cuestas completadas sin parar', mn: 55,
+      o = { n: `Cuestas largas ${n} × ${mins} min`, k: 'Cardio y piernas', m: 'reps', tgt: n, unit: 'cuestas completadas sin parar', mn: n * (mins * 2 + 1) + 12 + 10, calMin: 12, coolMin: 10,
         cal: '10 min de trote suave hasta la cuesta + 3 progresivos cortos.',
-        main: [`${n} subidas de ${mins} min a esfuerzo fuerte y constante (cuesta o cinta al 6–10 %).`, 'Si la pendiente es fuerte, sube andando rápido con manos en los muslos: es lo que harás en Andorra.', 'Baja trotando suave y controlando: rodillas flexionadas, paso corto.'],
-        cool: '10 min de trote suave + estirar gemelos y cuádriceps.', eff: '8/10 en las subidas' };
+        main: [X('Subidas', `${n} × ${mins} min`, 'bajar trotando suave', 'Esfuerzo fuerte y constante. Cuesta del 6–10 % o cinta a esa pendiente.'),
+          X('Si la pendiente es fuerte', 'andar rápido', '', 'Manos en los muslos y paso corto: es lo que harás en Andorra.'),
+          X('Bajada', 'trotando', '', 'Rodillas flexionadas, paso corto, mirada 3 m por delante.')],
+        cool: '10 min de trote suave + estirar gemelos y cuádriceps.', med: 'Cuántas subidas completaste sin parar.', eff: '8/10 en las subidas' };
     } else {
-      o = { n: 'Cambios de ritmo 6×1 min', k: 'Cardio', m: 'reps', tgt: 6, unit: 'cambios completados', mn: 35,
-        cal: '10 min de trote suave.', main: ['6×1 min a ritmo vivo (no a tope), 2 min de trote suave entre medias.'],
-        cool: '8 min de trote suave.', eff: '6–7/10' };
+      o = { n: 'Cambios de ritmo 6 × 1 min', k: 'Cardio', m: 'reps', tgt: 6, unit: 'cambios completados', mn: 40, calMin: 10, coolMin: 8,
+        cal: '10 min de trote suave.', main: [X('Cambios', '6 × 1 min a ritmo vivo', '2 min trotando', 'Rápido pero cómodo, no a tope: la carrera está cerca.')],
+        cool: '8 min de trote suave.', med: 'Cuántos cambios completaste.', eff: '6–7/10' };
     }
   } else if (sid === 's4') {
     const Dt = { 1: 200, 2: 250, 3: 180, 4: 300, 5: 350, 6: 400, 7: 300, 8: 500, 9: 900, 10: 450, 11: 700, 12: 800, 13: 400 }[c];
     if (c === 9) {
       const tgt = Math.round(Dt * (B ? 0.9 : 1) / 50) * 50;
-      o = { n: 'Montaña · Semana Santa', k: 'Montaña', m: 'dplus', tgt, unit: 'metros de desnivel positivo', mn: 180, special: true,
+      o = { n: 'Montaña · Semana Santa', k: 'Montaña', m: 'dplus', tgt, unit: 'metros de desnivel positivo', mn: 180, calMin: 10, coolMin: 10, special: true,
         cal: 'Desayuno con carbohidratos 2 h antes. 10 min andando suave antes de la primera subida.',
-        main: [`Ruta de ≈3 h con +${tgt} m (o lo más cerca que encontréis).`, 'Llano y bajadas corriendo suave; subidas andando FUERTE sin pararos.', 'Practicad las bajadas: rodillas flexionadas, paso corto, mirada 3 m por delante.', '30 burpees en la cima.', 'Comer algo cada 45 min y beber cada 20 min. Zapatillas de trail.'],
-        cool: '10 min andando + estirar. Apunta cómo han ido las bajadas.', eff: '7/10 de media' };
+        main: [X('Ruta de montaña', `≈3 h con +${tgt} m`, '', 'O lo más parecido que encontréis.'),
+          X('Llano y bajadas', 'corriendo suave', '', 'Bajadas con rodillas flexionadas, paso corto, mirada 3 m por delante.'),
+          X('Subidas', 'andando FUERTE', '', 'Sin pararos. Manos en los muslos si es empinado.'),
+          X('Burpees en la cima', '30', '', ''),
+          'Come algo cada 45 min y bebe cada 20 min. Zapatillas de trail.'],
+        cool: '10 min andando + estirar. Apunta cómo han ido las bajadas.', med: 'El desnivel positivo total que marque el reloj o la app.', eff: '7/10 de media' };
     } else {
       const tgt = Math.round(Dt * pr.dp / 250 * fx('s4') / 10) * 10;
-      const moch = kgMochila ? ` con mochila de ${B ? kgMochila - 1 : kgMochila} kg` : '';
-      o = { n: 'Subida', k: 'Cardio y piernas', m: 'dplus', tgt, unit: 'metros subidos', mn: Math.round(tgt / 10) + 20,
+      const moch = kgMochila ? `Con mochila de ${B ? kgMochila - 1 : kgMochila} kg. ` : '';
+      o = { n: 'Subida', k: 'Cardio y piernas', m: 'dplus', tgt, unit: 'metros de desnivel subidos', mn: Math.round(tgt / 10) + 8 + 6 + 6, calMin: 8, coolMin: 6,
         cal: '8 min andando rápido o trote suave + movilidad de tobillos.',
-        main: [`+${tgt} m de subida${moch}, en el sitio que tengas:`, '· Cinta: 10–15 % de pendiente, andando rápido (30 min al 12 % a 5 km/h ≈ 300 m).', '· Escaleras: cuenta pisos (1 piso ≈ 3 m). Baja también por las escaleras, controlando.', '· Cuesta larga: súbela entera, baja trotando suave.',
-          st >= 3 ? '30 burpees al terminar la última subida.' : 'Paso corto y braceo activo.', 'En cinta no hay bajada: acaba con 3×10 bajadas lentas de escalón por pierna.'],
-        cool: '5 min andando + estirar gemelos y cuádriceps.', eff: '7–8/10' };
+        main: [X('Desnivel acumulado', `+${tgt} m`, '', `${moch}Paso corto y braceo activo, sin agarrarte a la cinta.`),
+          { h: 'Elige dónde' },
+          X('Cinta', cintaTxt(tgt), '', `Andando rápido (5–6 km/h). Por ejemplo, ${tgt} m al 12 % a 5,5 km/h son unos ${Math.round(tgt / 119 / 5.5 * 60)} min.`),
+          X('Escaleras', `${Math.round(tgt / 3)} pisos`, '', '1 piso ≈ 3 m. Baja también por las escaleras, controlando.'),
+          X('Cuesta larga', 'repetir', '', 'Súbela entera y baja trotando suave hasta sumar el desnivel.'),
+          ...(st >= 3 ? [X('Burpees', '30 al acabar', '', 'Al terminar la última subida, sin descansar.')] : []),
+          X('Bajadas de escalón', '3 × 10 por pierna', '45 s', 'Si fue en cinta (no hay bajada): baja en 3 s controlando la rodilla.')],
+        cool: '5 min andando + estirar gemelos y cuádriceps.',
+        med: 'Metros de desnivel subidos. Cinta: usa la calculadora del registro (km + %). Escaleras: pisos × 3.', eff: '7–8/10' };
     }
   } else if (sid === 's5') {
     const R = dl || st === 5 ? 3 : st === 1 ? 3 : st === 2 ? 4 : 5;
     const br = Math.max(4, Math.round((Math.max(5, Math.round(8 * 120 / pr.burp)) + Math.floor(g / 2)) * fx('s5')));
     const kg = st === 1 ? (B ? 8 : 10) : st === 2 ? (B ? 12 : 15) : (B ? 15 : 20);
     const bloque = st >= 2 && st <= 4 && !dl;
-    const main = [`${R} vueltas al circuito, 2 min de descanso entre vueltas. Cada estación imita un obstáculo real:`,
-      `· Penalización: ${br} burpees a ritmo constante.`,
-      st === 1 ? '· Monkey bars: colgado con 6 cambios de mano (o media escalera horizontal de parque).' : `· Monkey bars: recorre la escalera horizontal del parque ${st === 2 ? 'ida' : 'ida y vuelta'} (si no hay, 12 cambios de mano colgado).`,
-      st === 1 ? `· Carga: 20 m con garrafa o mochila de ${kg} kg.` : st === 2 ? `· Saco: 30 m con la mochila de ${kg} kg al hombro (cambia de hombro a la mitad).` : `· Cubo: 40 m abrazando la mochila de ${kg} kg contra el pecho, sin soltarla.`,
-      st === 1 ? '· Muro: 8 saltos a banco o escalón.' : '· Muro: 3 pasos de un muro o banco alto (manos arriba, pie, pasar al otro lado).',
-      '· Arrastre: bear crawl o reptar 20 m.'];
-    if (st >= 2) main.push(st === 2 ? '· Cuerda: 3 dominadas negativas agarrando una toalla.' : '· Cuerda: 2 subidas de cuerda si hay gimnasio; si no, 3 dominadas con toalla.');
-    if (st >= 3) main.push('· Atlas: levantar la mochila del suelo al hombro 5 veces.');
-    if (bloque) main.push('Al final: 30 burpees SEGUIDOS (como una penalización real). Apunta todos los burpees.');
-    o = { n: 'Obstáculos', k: 'Híbrido', m: 'reps', tgt: R * br + (bloque ? 30 : 0), unit: 'burpees totales', mn: 50,
-      cal: '5 min de trote, rotaciones de hombros y muñecas, 10 sentadillas, 10 jumping jacks, 10 flexiones lentas, 2 colgados de 10 s.',
-      main, cool: '5 min andando + estirar antebrazos, hombros y espalda.', eff: '7–8/10. Si el agarre falla en una estación, apúntalo en la nota: es lo que más cuesta en carrera.' };
+    const main = [{ h: `Circuito · ${R} vueltas, 2 min de descanso entre vueltas` }, 'Cada estación imita un obstáculo de la carrera. Sin descanso entre estaciones.',
+      X('Burpees (penalización)', `${br}`, '', 'Pecho al suelo y salto. Ritmo constante, no a tope.'),
+      st === 1 ? X('Monkey bars', '6 cambios de mano', '', 'Colgado en barra o media escalera horizontal de parque.') : X('Monkey bars', st === 2 ? 'escalera de ida' : 'ida y vuelta', '', 'Escalera horizontal de parque. Si no hay: 12 cambios de mano colgado.'),
+      st === 1 ? X('Carga', `20 m con ${kg} kg`, '', 'Garrafa o mochila.') : st === 2 ? X('Saco', `30 m con ${kg} kg al hombro`, '', 'Mochila al hombro; cambia de hombro a la mitad.') : X('Cubo', `40 m con ${kg} kg`, '', 'Abrazando la mochila contra el pecho, sin soltarla.'),
+      st === 1 ? X('Muro', '8 saltos a banco o escalón', '', 'Aterriza suave, con las rodillas flexionadas.') : X('Muro', '3 pasos de banco alto', '', 'Manos arriba, pie al banco y pasar al otro lado.'),
+      X('Arrastre', '20 m', '', 'Bear crawl (a cuatro patas con rodillas sin tocar el suelo) o reptando.')];
+    if (st >= 2) main.push(st === 2 ? X('Cuerda', '3 dominadas negativas con toalla', '', 'Agarra una toalla colgada de la barra.') : X('Cuerda', '2 subidas (o 3 dominadas con toalla)', '', 'Si hay gimnasio con cuerda. Pinza con los pies.'));
+    if (st >= 3) main.push(X('Atlas', '5 levantamientos', '', 'Mochila del suelo al hombro, espalda recta.'));
+    if (bloque) main.push({ h: 'Final' }, X('Burpees seguidos', '30', '', 'Como una penalización real. Súmalos al total.'));
+    o = { n: 'Obstáculos', k: 'Híbrido', m: 'reps', tgt: R * br + (bloque ? 30 : 0), unit: 'burpees totales', mn: R * 9 + (bloque ? 4 : 0) + 10 + 5, calMin: 10, coolMin: 5,
+      cal: '5 min de trote. Rotaciones de hombros y muñecas, 10 sentadillas, 10 jumping jacks, 10 flexiones lentas, 2 colgados de 10 s.',
+      main, cool: '5 min andando + estirar antebrazos, hombros y espalda.',
+      med: `Todos los burpees: ${R} vueltas × ${br}${bloque ? ' + 30 finales' : ''} = ${R * br + (bloque ? 30 : 0)} si completas todo. Si el agarre falla en alguna estación, apúntalo en la nota.`, eff: '7–8/10' };
   } else if (sid === 's6') {
     const fs = Math.max(3, Math.round((Math.max(4, Math.round(pr.flex * 0.55)) + Math.min(8, g)) * fx('s6'))), sets = dl ? 3 : st === 5 ? 2 : 4;
     const ss = Math.max(8, Math.round(pr.sent * 0.3)) + Math.min(6, g);
     const pl = Math.min(90, Math.round(pr.plan * 0.5) + 5 * g);
-    const main = [`Flexiones ${sets}×${fs}, descanso 90 s.`, 'Press de hombros con mancuernas o mochila 3×10, 75 s.',
-      st >= 3 ? 'Fondos en paralelas 3×8 (o en banco 3×12), 75 s.' : 'Fondos en banco 3×10, 60 s.',
-      `Sentadilla 3×${ss}${st === 1 ? ' (con mochila si te sobra)' : ` con mochila de ${st === 2 ? 8 : 12} kg`}, 90 s.`,
-      st === 1 ? 'Zancadas alternas 3×10 por pierna, 60 s.' : `Sentadilla búlgara 3×${st === 2 ? 8 : 10} por pierna, 75 s.`];
-    if (st >= 2) main.push('Muro: 3×5 subidas explosivas a un banco alto apoyando manos (empuje + pierna).');
-    main.push(`Plancha 3×${pl} s y leñador con goma 3×10 por lado.`);
-    o = { n: 'Fuerza B · pecho, hombros y piernas', k: 'Fuerza', m: 'reps', tgt: sets * fs, unit: 'flexiones totales', mn: 55,
-      cal: '5 min de bici o trote suave, círculos de brazos, 2×8 flexiones inclinadas, 2×10 sentadillas sin peso, movilidad de cadera.',
-      main, cool: '6 min de estiramientos: pecho, hombros, tríceps, cuádriceps, glúteos.', eff: '7/10. Técnica limpia antes que más repeticiones.' };
+    const main = [{ h: 'Bloque 1 · Empuje (≈18 min)' },
+      X('Flexiones', `${sets} × ${fs}`, '90 s', 'Pecho a un puño del suelo, cuerpo recto. Es la marca que apuntas.'),
+      X('Press de hombros', '3 × 10', '75 s', 'Mancuernas o mochila por encima de la cabeza, sin arquear la espalda.'),
+      st >= 3 ? X('Fondos en paralelas', '3 × 8', '75 s', 'O en banco 3 × 12. Baja hasta codos a 90°.') : X('Fondos en banco', '3 × 10', '60 s', 'Manos en el banco detrás de ti, baja hasta codos a 90°.'),
+      { h: 'Bloque 2 · Piernas (≈18 min)' },
+      X('Sentadilla', `3 × ${ss}`, '90 s', st === 1 ? 'Sin peso o con mochila si te sobra. Muslo paralelo, rodillas hacia fuera.' : `Con mochila de ${st === 2 ? 8 : 12} kg. Muslo paralelo, rodillas hacia fuera.`),
+      st === 1 ? X('Zancadas alternas', '3 × 10 por pierna', '60 s', 'Rodilla de atrás casi al suelo, tronco recto.') : X('Sentadilla búlgara', `3 × ${st === 2 ? 8 : 10} por pierna`, '75 s', 'Pie de atrás sobre un banco; baja recto.')];
+    if (st >= 2) main.push(X('Salto al muro', '3 × 5', '60 s', 'Subidas explosivas a un banco alto apoyando las manos (empuje + pierna).'));
+    main.push({ h: 'Bloque 3 · Abdomen (≈8 min)' },
+      X('Plancha', `3 × ${pl} s`, '45 s', 'Antebrazos y puntas de pie, cadera alineada.'),
+      X('Leñador con goma o mochila', '3 × 10 por lado', '45 s', 'Gira el tronco de abajo a arriba en diagonal, brazos estirados.'));
+    o = { n: 'Fuerza B · pecho, hombros y piernas', k: 'Fuerza', m: 'reps', tgt: sets * fs, unit: 'flexiones totales', mn: 58, calMin: 8, coolMin: 6,
+      cal: '5 min de bici o trote suave. Círculos de brazos, 2 × 8 flexiones inclinadas, 2 × 10 sentadillas sin peso, movilidad de cadera.',
+      main, cool: '6 min de estiramientos: pecho, hombros, tríceps, cuádriceps y glúteos.',
+      med: `Las flexiones totales del bloque 1 (por ejemplo ${sets} × ${fs} = ${sets * fs}).`, eff: '7/10. Técnica limpia antes que más repeticiones.' };
   } else if (sid === 's7') {
     if (c === 12) {
       const tgt = B ? 1200 : 1300;
-      o = { n: 'Simulacro en montaña', k: 'Montaña', m: 'dplus', tgt, unit: 'metros de desnivel positivo', mn: 240, special: true,
+      o = { n: 'Simulacro en montaña', k: 'Montaña', m: 'dplus', tgt, unit: 'metros de desnivel positivo', mn: 240, calMin: 10, coolMin: 10, special: true,
         cal: 'Desayuno de carrera 2–3 h antes (lo mismo que comerás en Andorra). 10 min andando.',
-        main: [`18–21 km con +${tgt}–1.500 m. Unas 4 h.`, 'Exactamente como en carrera: correr lo fácil, subir andando fuerte, NO pararse.', '30 burpees cada hora.', 'En una subida: 200 m cargando la mochila de 10 kg en brazos.', 'Misma ropa, zapatillas, gel y bebida que el día de la carrera. Come cada 45 min.'],
-        cool: 'Andar 10 min, comer proteína y carbohidratos, piernas en alto. Anota qué ha fallado.', eff: '7/10 de media: es un ensayo, no una carrera' };
+        main: [X('Simulacro', `18–21 km con +${tgt}–1.500 m`, '', 'Unas 4 h. Exactamente como en carrera: correr lo fácil, subir andando fuerte y NO pararse.'),
+          X('Burpees', '30 cada hora', '', ''), X('Carga', '200 m con 10 kg en brazos', '', 'En una de las subidas.'),
+          'Misma ropa, zapatillas, gel y bebida que el día de la carrera. Come cada 45 min.'],
+        cool: 'Andar 10 min, comer proteína y carbohidratos, piernas en alto. Anota qué ha fallado.', med: 'El desnivel positivo total del reloj o la app.', eff: '7/10 de media: es un ensayo, no una carrera' };
     } else {
       const km = { 1: 5, 2: 6, 3: 5, 4: 8, 5: 9, 6: 10, 7: 8, 8: 12, 9: 13, 10: 10, 11: 16, 13: 10 }[c];
       const tgt = P + (st >= 3 ? 85 : 75);
-      const main = [`${km} km seguidos a ${fmt(tgt)}/km${st >= 3 ? ' (orientativo: busca recorrido con cuestas)' : ''}.`, 'No pares a andar: baja el ritmo si hace falta.', 'Bebe 150 ml cada 20 min.'];
-      if (km >= 12) main.push('Come un gel o barrita a partir de los 75 min (prueba lo que usarás en carrera).');
-      if (st >= 3 && c !== 10) main.push('En el km 8: 30 burpees y sigue corriendo.');
+      const main = [X('Carrera larga', `${km} km a ${fmt(tgt)}/km`, 'sin parar', `${st >= 3 ? 'Orientativo: busca recorrido con cuestas. ' : ''}Si hace falta, baja el ritmo, pero no andes. En cinta: ${kmh(tgt)} km/h.`),
+        X('Beber', '150 ml cada 20 min', '', '')];
+      if (km >= 12) main.push(X('Comer', 'gel o barrita a los 75 min', '', 'Prueba lo que usarás en carrera.'));
+      if (st >= 3 && c !== 10) main.push(X('Burpees en el km 8', '30', '', 'Y sigue corriendo.'));
       main.push('Último km: acelera solo si queda fuerza.');
-      o = { n: 'Carrera larga', k: 'Cardio', m: 'pace', tgt, km, unit: 'ritmo medio por km (m:ss)', mn: Math.round(km * tgt / 60) + 15,
+      o = { n: 'Carrera larga', k: 'Cardio', m: 'pace', tgt, km, unit: 'ritmo medio por km (m:ss)', mn: Math.round(km * tgt / 60) + 15, calMin: 8, coolMin: 7,
         cal: '5 min andando rápido + movilidad. Desayuno ligero 1 h antes.', main,
-        cool: '5 min andando + estirar tren inferior. Come algo con proteína y carbohidratos.', eff: '5–6/10. Es la sesión que más se parece a la carrera.' };
+        cool: '5 min andando + estirar tren inferior. Come algo con proteína y carbohidratos.',
+        med: 'El ritmo medio por km. Si hiciste otros km, ponlos y la app lo ajusta.', eff: '5–6/10. Es la sesión que más se parece a la carrera.' };
     }
   }
   o.sid = sid; o.deload = dl;
@@ -697,7 +809,7 @@ function dayOf(doc, c, sid) {
   return DEF_DAYS[sid];
 }
 
-if (typeof module !== 'undefined') module.exports = { timeline, START, fd, phase, cyStart, S, T, cycleStat, score, asaltos, params, parseT, fmt, pct, ETAPAS, stageOf, dayOf, balanceStage, setToday: d => { TODAY_OVERRIDE = d; } };
+if (typeof module !== 'undefined') module.exports = { dplusCinta, timeline, START, fd, phase, cyStart, S, T, cycleStat, score, asaltos, params, parseT, fmt, pct, ETAPAS, stageOf, dayOf, balanceStage, setToday: d => { TODAY_OVERRIDE = d; } };
 
 
 </script>
@@ -939,8 +1051,9 @@ async function fbInit() {
   return { doc: p => fs.doc(p) };
 }
 let DB = null, UID = null, LOCAL = false;
-const docs = { G: {}, B: {} };
-const loaded = { G: false, B: false };
+const docs = { G: {}, B: {}, E: {} };
+const loaded = { G: false, B: false, E: false };
+let eduBlocked = false;
 let notes = {}, readOnly = false, loadNote = '';
 const wq = {};
 const st = { me: null, menu: false, optLv: 3, tab: 'hoy', pv: null, who: null, open: null, err: {}, acc: {}, evs: [], enter: false };
@@ -967,7 +1080,8 @@ function save(path, data) {
       throw e;
     }
   }).catch(e => {
-    if (e && (e.code === 'invalid_argument' || e.code === 'permission-denied')) { readOnly = true; toast('No tienes permiso para guardar. Pide que te compartan la página como editor.'); render(); }
+    if (e && e.code === 'permission-denied' && path === 'atletas/E') { eduBlocked = true; toast('No se ha guardado: falta permitir a Edu en las reglas de Firebase.'); render(); }
+    else if (e && (e.code === 'invalid_argument' || e.code === 'permission-denied')) { readOnly = true; toast('No tienes permiso para guardar. Pide que te compartan la página como editor.'); render(); }
     else if (e && e.code === 'quota_exceeded') toast('La base de datos está llena: avisa a Borja.');
     else toast('No se ha podido guardar. Inténtalo otra vez.');
   });
@@ -993,7 +1107,7 @@ async function initDb() {
   if (!DB) {
     clearTimeout(timer);
     LOCAL = true; loadNote = 'Sin conexión con la base de datos: no se comparten los datos.';
-    for (const p of ['G', 'B']) { docs[p] = lsGet('spartan_local:atletas/' + p, {}); loaded[p] = true; }
+    for (const p of ['G', 'B', 'E']) { docs[p] = lsGet('spartan_local:atletas/' + p, {}); loaded[p] = true; }
     notes = lsGet('spartan_notes', {});
     render(); return;
   }
@@ -1009,6 +1123,8 @@ async function initDb() {
       checkRival(); softRender();
     }, e => { clearTimeout(timer); loaded[p] = true; loadNote = 'Se ha perdido la conexión con los datos. Recarga la página más tarde.'; render(); });
   }
+  DB.doc('atletas/E').onSnapshot(s => { docs.E = s.exists ? clone(s.data()) : {}; loaded.E = true; eduBlocked = false; checkRival(); softRender(); },
+    () => { loaded.E = true; eduBlocked = true; softRender(); });
   if (UID) {
     DB.doc('data/users/' + UID + '/notas').onSnapshot(s => { notes = s.exists ? clone((s.data() || {}).n || {}) : {}; softRender(); }, () => { });
   } else notes = lsGet('spartan_notes', {});
@@ -1063,8 +1179,13 @@ function render() {
   const tabs = [['hoy', 'Hoy', ic('<path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/>')], ['plan', 'Plan', ic('<path d="M8 6h13M8 12h13M8 18h13"/><path d="M3 6h.01M3 12h.01M3 18h.01"/>')],
     ['opc', 'Opcional', ic('<path d="M12 3v18M3 12h18"/>')],
     ['pulso', 'Pulso', ic('<path d="M2 21.5h20"/><path stroke-width="3.4" d="M3.5 19.5L5 12l5-4.5"/><path stroke-width="3.4" d="M20.5 19.5L19 12l-5-4.5"/><rect x="9" y="3.5" width="6" height="6" rx="2.2" fill="currentColor" stroke="none"/>')], ['metricas', 'Métricas', ic('<path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/>')], ['recorrido', 'Recorrido', ic('<path d="M2 20l7-12 4 7 3-4 6 9z"/>')]];
+  const IE = st.me === 'E', icEdu = ic('<circle cx="12" cy="7" r="3.5"/><path d="M5 21c0-4 3-7 7-7s7 3 7 7"/>');
+  if (IE) tabs.splice(0, tabs.length, ['hoy', 'Mis entrenos', tabs[0][2]], ['plan', 'Goncas y Borja', tabs[1][2]], tabs.find(t => t[0] === 'pulso'), tabs.find(t => t[0] === 'recorrido'));
+  else tabs.splice(5, 0, ['edu', 'Edu', icEdu]);
+  if (IE && !['hoy', 'plan', 'pulso', 'recorrido'].includes(st.tab)) st.tab = 'hoy';
   let body = '';
-  if (st.tab === 'hoy') body = hoyView();
+  if (st.tab === 'edu' || (IE && st.tab === 'hoy')) body = eduView(IE);
+  else if (st.tab === 'hoy') body = hoyView();
   else if (st.tab === 'plan') body = planView();
   else if (st.tab === 'opc') body = opcionalView();
   else if (st.tab === 'pulso') body = pulsoView();
@@ -1110,8 +1231,16 @@ function countdownInner() {
   const b = (n, l) => `<div class="cd-b"><b>${n}</b><span>${l}</span></div>`;
   return `<div class="cd-l">Faltan</div>${b(c.d, c.d === 1 ? 'día' : 'días')}${b(String(c.h).padStart(2, '0'), 'horas')}${b(String(c.mi).padStart(2, '0'), 'min')}`;
 }
-function countdownHtml() { return `<div class="cd" id="cd">${countdownInner()}</div>`; }
-setInterval(() => { const el = document.getElementById('cd'); if (el) el.innerHTML = countdownInner(); }, 15000);
+const TRACK0 = Date.UTC(2026, 10, 20, 23, 0); // sáb 21 nov 2026, 0:00 en España: inicio de la preparación
+function trackInner() {
+  const tot = RACE_TS - TRACK0, f = Math.max(0, Math.min(1, (Date.now() - TRACK0) / tot));
+  const day = Math.max(1, Math.ceil((Date.now() - TRACK0) / 864e5)), days = Math.ceil(tot / 864e5);
+  return `<div class="trk-bar"><div class="trk-fill" style="width:${(f * 100).toFixed(2)}%"></div>
+      <span class="trk-run" style="left:${(f * 100).toFixed(2)}%">🏃</span><span class="trk-flag">🏁</span></div>
+    <div class="trk-l"><span>21 nov</span><span>Día ${Math.min(day, days)} de ${days} · ${Math.round(f * 100)} %</span><span>5 jun</span></div>`;
+}
+function countdownHtml() { return `<div class="cd" id="cd">${countdownInner()}</div><div class="trk" id="trk">${trackInner()}</div>`; }
+setInterval(() => { const el = document.getElementById('cd'); if (el) el.innerHTML = countdownInner(); const tk = document.getElementById('trk'); if (tk) tk.innerHTML = trackInner(); }, 15000);
 
 /* ===== Login ===== */
 function loginView() {
@@ -1120,7 +1249,7 @@ function loginView() {
     <div class="brand big">SPARTAN<span>·</span>ANDORRA</div>
     ${countdownHtml()}
     <p class="mut">Beast 21 km · 30 obstáculos · sáb 5 jun 2027</p>
-    <div class="pick">${['G', 'B'].map(p => `<button class="pk ${sel === p ? 'on' : ''}" data-act="loginsel" data-v="${p}" style="--c:var(--${p})">${NAMES[p]}</button>`).join('')}</div>
+    <div class="pick">${['G', 'B', 'E'].map(p => `<button class="pk ${sel === p ? 'on' : ''}" data-act="loginsel" data-v="${p}" style="--c:var(--${p})">${NAMES[p]}</button>`).join('')}</div>
     ${sel ? `<form data-form="login" class="pinf"><input id="pin" inputmode="numeric" maxlength="4" autocomplete="off" placeholder="PIN de 4 cifras" aria-label="PIN"><button class="btn">Entrar</button></form>
     <div class="err">${esc(st.err.login || '')}</div>` : ''}
   </div>`;
@@ -1203,7 +1332,7 @@ function diffTxt(ses, v) {
 }
 function fmtShort(s) { s = Math.round(s); return s < 60 ? s + ' s' : fmt(s); }
 function piqueBanner() {
-  const ot = OTHER[st.me], pq = docs[ot].pique;
+  const ot = OTHER[st.me]; if (!ot) return ''; const pq = docs[ot].pique;
   if (!pq || typeof pq.ts !== 'number') return '';
   const seen = lsGet('spartan_pq_' + st.me, 0);
   if (pq.ts <= seen || Date.now() - pq.ts > 7 * DAY) return '';
@@ -1248,19 +1377,29 @@ function sessionCard(p, key, startOpen) {
     <div class="sc-r">${tag}<span class="chev">${open ? '−' : '+'}</span></div></div>`;
   let bodyH = '';
   if (open) {
-    const full = `<div class="blk"><div class="bt">Calentamiento</div><p>${ses.cal}</p></div>
-      <div class="blk"><div class="bt">Principal</div><ul>${ses.main.map(x => `<li>${x}</li>`).join('')}</ul></div>
-      <div class="blk"><div class="bt">Vuelta a la calma</div><p>${ses.cool}</p></div>
-      <div class="blk"><div class="bt">Esfuerzo</div><p>${ses.eff}</p></div>`;
     bodyH = `<div class="sc-b">
       ${tgtTxt ? `<div class="tgt"><span class="lbl">Objetivo${mine ? '' : ' de ' + NAMES[p]}</span><b>${tgtTxt}</b>${['reps', 'dplus'].includes(ses.m) ? `<span class="mut sm">${ses.unit}</span>` : ''}${ses.adjTxt ? `<span class="adj">${ses.adjTxt}</span>` : ''}</div>` : ''}
-      ${acc('f:' + key + '|' + p, 'Ver la sesión completa', '', full, false)}
+      ${acc('f:' + key + '|' + p, 'La sesión', '≈' + ses.mn + ' min', sesDetail(ses), !rec)}
       ${daySel ? acc('dy:' + key, 'Cambiar de día', fd(pdi), daySel, false) : ''}
       ${res}
       ${mine ? acc('rg:' + key, rec ? 'Nota y opciones' : 'Registrar sesión', '', regForm(p, key, ses, rec), !rec && canRegister(key)) : ''}
     </div>`;
   }
   return `<section class="card sc ${rec ? 'done' : ''}" style="--lvc:${LVC[lv.n]}">${head}${!open ? res : ''}${bodyH}</section>`;
+}
+function itemH(x) {
+  if (typeof x === 'string') return `<li class="nt">${x}</li>`;
+  if (x.h) return `<li class="xh">${x.h}</li>`;
+  return `<li class="xi"><div class="xr"><b>${x.e}</b>${x.d ? `<span class="xd">${x.d}</span>` : ''}</div>${x.r ? `<div class="xrest">Descanso: ${x.r}</div>` : ''}${x.how ? `<div class="xs">${x.how}</div>` : ''}</li>`;
+}
+function sesDetail(ses) {
+  const cm = ses.calMin != null ? ses.calMin : 8, km = ses.coolMin != null ? ses.coolMin : 6, pm = Math.max(5, ses.mn - cm - km);
+  return `<div class="tline"><span>Total <b>≈${ses.mn} min</b></span>${cm ? `<span>Calent. ${cm}</span>` : ''}<span>Principal ${pm}</span>${km ? `<span>Vuelta ${km}</span>` : ''}</div>
+    ${ses.cal && ses.cal !== '—' ? `<div class="blk"><div class="bt">Calentamiento · ${cm} min</div><p>${ses.cal}</p></div>` : ''}
+    <div class="blk"><div class="bt">Principal · ${pm} min</div><ul class="xl">${ses.main.map(itemH).join('')}</ul></div>
+    ${ses.cool && ses.cool !== '—' ? `<div class="blk"><div class="bt">Vuelta a la calma · ${km} min</div><p>${ses.cool}</p></div>` : ''}
+    ${ses.med ? `<div class="med"><b>Qué apuntar:</b> ${ses.med}</div>` : ''}
+    <div class="blk"><div class="bt">Esfuerzo</div><p>${ses.eff}</p></div>`;
 }
 function multiTxt(v) {
   return `Flex ${v.flex} · Sentad. ${v.sent} · Domin. ${v.dom} · Colgado ${v.colg} s · Plancha ${v.plan} s · 30 burpees ${fmt(v.burp)}`;
@@ -1280,7 +1419,10 @@ function regForm(p, key, ses, rec) {
   let val = '';
   if (ses.m === 'pace' || ses.m === 'rep' || ses.m === 'time') val = `<div class="fl">${ses.unit.replace(' (m:ss)', '')}${wheelHtml('v-' + key, ses.tgt != null ? ses.tgt : params(p, docs[p]).t5k)}</div>`;
   if ((ses.m === 'pace' || ses.m === 'time') && ses.km) val += `<label class="fl">Km que has hecho de verdad <span class="mut sm">(déjalo vacío si fueron ${String(ses.km).replace('.', ',')})</span><input id="km-${key}" type="text" inputmode="decimal" autocomplete="off" placeholder="${String(ses.km).replace('.', ',')}"></label>`;
-  else if (ses.m === 'reps' || ses.m === 'dplus') val = `<label class="fl">${ses.unit}<input id="v-${key}" type="number" min="0" inputmode="numeric" placeholder="${ses.tgt || ''}"></label>`;
+  else if (ses.m === 'reps' || ses.m === 'dplus') val = `<label class="fl">${ses.unit}<input id="v-${key}" type="number" min="0" inputmode="numeric" placeholder="${ses.tgt || ''}"></label>`
+    + (ses.m === 'dplus' ? `<div class="calc"><div class="sm"><b>¿En cinta?</b> Pon km y pendiente y te calcula los metros</div>
+      <div class="calc-r"><input id="ck-${key}" type="text" inputmode="decimal" autocomplete="off" placeholder="km"><input id="cp-${key}" type="text" inputmode="decimal" autocomplete="off" placeholder="% pend."><button type="button" class="btn ghost sm" data-act="dpcalc" data-k="${key}">Calcular</button></div>
+      <div class="mut sm">Escaleras: pisos × 3 m.</div></div>` : '');
   else if (ses.m === 'multi') val = `<div class="grid2">${[['flex', 'Flexiones'], ['sent', 'Sentadillas 1 min'], ['dom', 'Dominadas'], ['colg', 'Colgado (s)'], ['plan', 'Plancha (s)']].map(([k, l]) => `<label class="fl">${l}<input id="v-${key}-${k}" type="number" min="0" inputmode="numeric"></label>`).join('')}<div class="fl" style="grid-column:1/-1">30 burpees contra reloj${wheelHtml('v-' + key + '-burp', params(p, docs[p]).burp)}</div></div>`;
   return `<form class="reg" data-form="reg" data-k="${key}">
     <label class="fl">Fecha<select id="d-${key}">${days.map(d => `<option value="${d}" ${d === t ? 'selected' : ''}>${fd(d)}</option>`).join('')}</select></label>
@@ -1294,7 +1436,7 @@ function regForm(p, key, ses, rec) {
 /* ===== PLAN ===== */
 function planView() {
   const t = todayDi(), ph = phase(t);
-  const who = st.who || st.me, mine = who === st.me;
+  const who = st.who || (st.me === 'E' ? 'G' : st.me), mine = who === st.me;
   let pv = st.pv;
   if (pv == null) pv = ph.k === 'pre' || ph.k === 'test' ? 0 : ph.k === 'cycle' ? ph.c : ph.k === 'race' || ph.k === 'post' ? 14 : 1;
   const label = pv === 0 ? 'Semana de prueba' : pv === 14 ? 'Semana de carrera' : `Ciclo ${pv} · ${stageOf(pv).name}`;
@@ -1390,7 +1532,7 @@ function pulsoView() {
       ${ETAPAS.filter(e => t >= cyStart(e.cs[0])).map(e => { const x = balanceStage('G', docs.G, e, t), y = balanceStage('B', docs.B, e, t); return `<tr><td>${e.n}. ${e.name}</td><td style="color:var(--G)">${signed(x.bal)} <span class="mut sm">(${x.ex}/${x.at})</span></td><td style="color:var(--B)">${signed(y.bal)} <span class="mut sm">(${y.ex}/${y.at})</span></td></tr>`; }).join('') || '<tr><td colspan="3" class="mut">Empieza en el ciclo 1.</td></tr>'}
     </table>`, false);
   h += acc('pl:as', 'Asaltos', `${wa} – ${wb}`, `${as.slice(-10).reverse().map(x => `<div class="asalto"><span class="mut sm">C${x.c}</span> ${x.n}<span class="fr"><span style="color:var(--G)">${pctTxt(x.pa)}</span> · <span style="color:var(--B)">${pctTxt(x.pb)}</span> ${x.w ? `<span class="dot" style="background:var(--${x.w})"></span>` : '='}</span></div>`).join('') || '<div class="mut sm">Aún sin asaltos</div>'}`, false);
-  h += acc('pl:pq', 'Picar a ' + NAMES[OTHER[st.me]], '', `<div class="pqs">${PIQUES.map((p, i) => `<button class="btn ghost sm" data-act="picar" data-v="${i}">${esc(p)}</button>`).join('')}</div>
+  if (OTHER[st.me]) h += acc('pl:pq', 'Picar a ' + NAMES[OTHER[st.me]], '', `<div class="pqs">${PIQUES.map((p, i) => `<button class="btn ghost sm" data-act="picar" data-v="${i}">${esc(p)}</button>`).join('')}</div>
     <form class="pqf" data-form="pique"><input id="pq-txt" type="text" maxlength="140" autocomplete="off" placeholder="O escribe lo tuyo…" aria-label="Mensaje para ${NAMES[OTHER[st.me]]}"><button class="btn sm">Enviar</button></form>
     <div class="err">${esc(st.err.pique || '')}</div>
     <div class="mut sm">Le saldrá arriba cuando abra la web (máximo 140 caracteres).</div>`, false);
@@ -1401,7 +1543,7 @@ function pctTxt(p) { if (p == null) return '–'; const v = Math.round(p * 100);
 
 /* ===== RECORRIDO ===== */
 function recorridoView() {
-  const t = todayDi(), me = st.me, left = RACE_DI - t, ph = phase(t);
+  const t = todayDi(), me = st.me === 'E' ? 'G' : st.me, left = RACE_DI - t, ph = phase(t);
   const curSt = ph.k === 'cycle' ? stageOf(ph.c).n : ph.k === 'race' || ph.k === 'post' ? 5 : 0;
   let h = `<section class="card hero"><div class="lbl">Spartan Beast Andorra · sáb 5 jun</div><div class="big-n">${Math.max(0, left)}<small> días</small></div>
     <div class="mut sm">21 km · +1.500 m · 30 obstáculos · no pararse nunca</div></section>`;
@@ -1414,7 +1556,7 @@ function recorridoView() {
   for (const e of ETAPAS) {
     const c0 = e.cs[0], c1 = e.cs[1];
     const a0 = S(c0, 's1', me, docs[me]), a1 = S(c1, 's1', me, docs[me]);
-    const kms = []; for (let c = c0; c <= c1; c++) { const o = S(c, 's7', me, docs[me]); if (o.m === 'pace') { const m = o.main[0].match(/^(\d+)/); if (m) kms.push(+m[1]); } }
+    const kms = []; for (let c = c0; c <= c1; c++) { const o = S(c, 's7', me, docs[me]); if (o.m === 'pace') { if (o.km) kms.push(o.km); } }
     const sub = []; for (let c = c0; c <= c1; c++) sub.push(S(c, 's4', me, docs[me]).tgt);
     const isOpen = st.openSt != null ? st.openSt === e.n : e.n === Math.max(1, curSt);
     h += `<section class="card et ${e.n === curSt ? 'cur' : ''}"><div class="sc-h" data-act="openst" data-v="${e.n}">
@@ -1475,8 +1617,8 @@ function opcionalView() {
     <div class="lvs">${[1, 2, 3, 4].map(n => `<button class="lvb ${lvSel === n ? 'on' : ''}" style="--c:${LVC[n]}" data-act="optlv" data-v="${n}">${LVN[n]}</button>`).join('')}</div></section>`;
   h += `<h3 class="h">Te recomiendo</h3>`;
   h += cands.map((x, i) => {
-    const ses = x.ses, full = `<div class="blk"><div class="bt">Calentamiento</div><p>${ses.cal}</p></div><div class="blk"><div class="bt">Principal</div><ul>${ses.main.map(m => `<li>${m}</li>`).join('')}</ul></div><div class="blk"><div class="bt">Vuelta a la calma</div><p>${ses.cool}</p></div>`;
-    const body = `${acc('of:' + x.sid, 'Ver la sesión', '', full, false)}
+    const ses = x.ses, full = sesDetail(ses);
+    const body = `${acc('of:' + x.sid, 'La sesión', '≈' + ses.mn + ' min', full, false)}
       <div class="fl">Esfuerzo${effHtml('op-r-' + x.sid)}</div>
       <div class="err">${esc((st.err.opt && st.err.opt[x.sid]) || '')}</div>
       <button class="btn" data-act="optdone" data-v="${x.sid}">Hecha</button>`;
@@ -1487,7 +1629,94 @@ function opcionalView() {
   return h;
 }
 
+/* ===== Edu: entrenamiento libre ===== */
+const ECATS = [
+  { k: 'run', n: 'Correr', i: '🏃', f: ['km', 't', 'dp'] }, { k: 'gym', n: 'Gimnasio', i: '🏋️', f: ['txt'] },
+  { k: 'cal', n: 'Flexiones', i: '💪', f: ['flex', 'dom', 'sent', 'plan'] }, { k: 'fut', n: 'Fútbol', i: '⚽', f: [] },
+  { k: 'pad', n: 'Pádel', i: '🎾', f: [] }, { k: 'golf', n: 'Golf', i: '⛳', f: ['hoyos'] },
+  { k: 'bici', n: 'Bici', i: '🚴', f: ['km', 'dp'] }, { k: 'mont', n: 'Montaña', i: '⛰️', f: ['km', 'dp'] }, { k: 'otro', n: 'Otro', i: '✳️', f: ['txt'] }];
+const EFIELDS = { km: ['Km', 'decimal', '8,5'], t: ['Tiempo (mm:ss o h:mm:ss)', 'text', '42:30'], dp: ['Desnivel + (m)', 'numeric', ''], txt: ['Qué has hecho', 'text', 'Press banca 4×8 70 kg, remo…'],
+  flex: ['Flexiones', 'numeric', ''], dom: ['Dominadas', 'numeric', ''], sent: ['Sentadillas', 'numeric', ''], plan: ['Plancha (s)', 'numeric', ''], hoyos: ['Hoyos', 'numeric', '18'] };
+const ecatOf = k => ECATS.find(c => c.k === k) || ECATS[ECATS.length - 1];
+function eduList() { return ((docs.E && docs.E.free) || []).filter(e => e && typeof e.di === 'number').sort((a, b) => b.di - a.di || b.ts - a.ts); }
+function eduChips(e) {
+  const c = [];
+  if (e.min) c.push(e.min + ' min');
+  if (e.km) c.push(String(e.km).replace('.', ',') + ' km');
+  if (e.t) c.push(fmt(e.t) + (e.km ? ` · ${fmt(Math.round(e.t / e.km))}/km` : ''));
+  if (e.dp) c.push('+' + e.dp + ' m');
+  if (e.flex) c.push(e.flex + ' flexiones'); if (e.dom) c.push(e.dom + ' dominadas'); if (e.sent) c.push(e.sent + ' sentadillas'); if (e.plan) c.push('plancha ' + e.plan + ' s');
+  if (e.hoyos) c.push(e.hoyos + ' hoyos');
+  if (e.r) c.push('esfuerzo ' + e.r + '/10');
+  return c.map(x => `<span class="chip">${x}</span>`).join('');
+}
+function eduView(mine) {
+  const L = eduList(), t = todayDi(), wk = Math.floor(t / 7);
+  const thisW = L.filter(e => Math.floor(e.di / 7) === wk);
+  const sum = (arr, k) => arr.reduce((a, e) => a + (+e[k] || 0), 0);
+  const kmW = Math.round(sum(thisW.filter(e => e.cat === 'run'), 'km') * 10) / 10;
+  const last = L[0], ago = last ? t - last.di : null;
+  const days = []; for (let d = t - 6; d <= t; d++) { const es = L.filter(e => e.di === d); days.push(`<div class="ed-d ${es.length ? 'on' : ''}"><span>${DOW[dateOf(d).getUTCDay()][0].toUpperCase()}</span><b>${es.length ? ecatOf(es[0].cat).i : '·'}</b></div>`); }
+  let h = '';
+  if (eduBlocked) h += `<div class="note-bar">Los datos de Edu no se pueden ${mine ? 'guardar' : 'leer'} todavía: hay que añadir "E" en las reglas de Firebase.</div>`;
+  h += `<section class="card ed-hero"><div class="row sb"><div><div class="lbl">${mine ? 'Tu semana' : 'Edu esta semana'}</div><div class="big-n">${thisW.length}<small> sesiones</small></div></div>
+    <div class="mut sm" style="text-align:right">${last ? (ago === 0 ? 'Último: hoy' : ago === 1 ? 'Último: ayer' : `Último: hace ${ago} días`) : 'Sin registros'}<br>Total: ${L.length}</div></div>
+    <div class="ed-week">${days.join('')}</div>
+    <div class="chips"><span class="chip">Minutos <b>${sum(thisW, 'min')}</b></span><span class="chip">Km corriendo <b>${String(kmW).replace('.', ',')}</b></span><span class="chip">Flexiones <b>${sum(thisW, 'flex')}</b></span></div></section>`;
+  if (mine) {
+    const cat = ecatOf(st.ecat || 'run');
+    const opts = []; for (let d = t; d >= t - 13; d--) opts.push(`<option value="${d}">${d === t ? 'Hoy · ' : d === t - 1 ? 'Ayer · ' : ''}${fd(d)}</option>`);
+    h += `<form class="card reg" data-form="edu"><div class="bt" style="margin-top:0">Apuntar entreno</div>
+      <div class="ecats">${ECATS.map(c => `<button type="button" class="ecat ${c.k === cat.k ? 'on' : ''}" data-act="ecat" data-v="${c.k}"><span>${c.i}</span>${c.n}</button>`).join('')}</div>
+      <div class="grid2"><label class="fl">Fecha<select id="ed-d">${opts.join('')}</select></label>
+      <label class="fl">Duración (min)<input id="ed-min" type="number" min="0" inputmode="numeric" placeholder="60"></label>
+      ${cat.f.map(k => `<label class="fl" ${k === 'txt' ? 'style="grid-column:1/-1"' : ''}>${EFIELDS[k][0]}<input id="ed-${k}" type="text" inputmode="${EFIELDS[k][1]}" autocomplete="off" placeholder="${EFIELDS[k][2]}"></label>`).join('')}</div>
+      <div class="fl">Esfuerzo${effHtml('ed-r')}</div>
+      <label class="fl">Comentario <span class="mut sm">(lo ven todos)</span><input id="ed-note" type="text" maxlength="140" autocomplete="off"></label>
+      <div class="err">${esc(st.err.edu || '')}</div>
+      <button class="btn" style="width:100%">Guardar</button></form>`;
+  }
+  h += `<h3 class="h">${mine ? 'Tus entrenos' : 'Entrenos de Edu'}</h3>`;
+  if (!L.length) h += `<div class="mut sm center">Sin registros</div>`;
+  h += L.slice(0, 40).map(e => { const c = ecatOf(e.cat); return `<section class="card ed-it"><div class="row sb"><div><b>${c.i} ${c.n}</b> <span class="mut sm">· ${fd(e.di)}</span></div>
+    ${mine ? `<button class="lnk danger" data-act="edel" data-v="${e.ts}">Borrar</button>` : ''}</div>
+    <div class="chips">${eduChips(e)}</div>${e.txt ? `<div class="sm" style="margin-top:6px">${esc(e.txt)}</div>` : ''}${e.note ? `<div class="mut sm" style="margin-top:4px">«${esc(e.note)}»</div>` : ''}</section>`; }).join('');
+  return h;
+}
+function eduEvents() {
+  if (!loaded.E) return;
+  const sk = 'spartan_seenE_' + st.me, seen = lsGet(sk, null), now = Date.now();
+  if (seen === null) { lsSet(sk, now); return; }
+  let added = false;
+  ((docs.E && docs.E.free) || []).filter(e => e && e.ts > seen && e.ts > now - 3 * DAY).slice(-2).forEach(e => {
+    const id = 'e' + e.ts; if (st.evs.some(x => x.id === id)) return;
+    const c = ecatOf(e.cat);
+    st.evs.push({ id, kind: 'done', txt: `Edu ha hecho ${c.n.toLowerCase()}${e.min ? ' · ' + e.min + ' min' : ''}${e.km ? ' · ' + String(e.km).replace('.', ',') + ' km' : ''}${e.flex ? ' · ' + e.flex + ' flexiones' : ''}.` }); added = true;
+  });
+  if (added) lsSet(sk, now);
+}
+function eduSubmit(val) {
+  const cat = ecatOf(st.ecat || 'run'), di = +val('ed-d'), min = val('ed-min') === '' ? 0 : Math.round(+val('ed-min')), r = +val('ed-r');
+  const e = { ts: Date.now(), di, cat: cat.k };
+  if (!(min >= 0 && min <= 1000)) return 'La duración tiene que ser un número de minutos.';
+  if (min) e.min = min;
+  for (const k of cat.f) {
+    const s = val('ed-' + k); if (s === '') continue;
+    if (k === 'txt') { e.txt = s.slice(0, 200); continue; }
+    if (k === 't') { const tt = parseT(s); if (tt == null) return 'El tiempo, en formato 42:30 o 1:05:00.'; e.t = tt; continue; }
+    const n = +s.replace(',', '.'); if (!(n >= 0 && n < 100000)) return `${EFIELDS[k][0]}: pon un número.`;
+    e[k] = k === 'km' ? Math.round(n * 100) / 100 : Math.round(n);
+  }
+  if (r >= 1 && r <= 10) e.r = r;
+  const note = val('ed-note'); if (note) e.note = note.slice(0, 140);
+  if (!e.min && !e.km && !e.flex && !e.txt && !e.hoyos) return 'Pon al menos la duración.';
+  mutate(d => { d.free = d.free || []; d.free.push(e); });
+  toast('Entreno guardado.'); celebrate('¡Entreno apuntado!', cat.i + ' ' + cat.n);
+  return '';
+}
+
 /* ===== Intensidad y esfuerzo ===== */
+
 const LVN = ['', 'Suave', 'Medio', 'Duro', 'Muy duro'], LVC = ['', '#f4b6ba', '#ea7f86', '#d62d36', '#a10c14'];
 function lvOf(ses) {
   const m = String(ses.eff || '').match(/(\d+)(?:–(\d+))?\/10/);
@@ -1532,6 +1761,8 @@ function evHtml() {
 function curAtrasos(p) { const ph = phase(todayDi()); return ph.k === 'cycle' ? totalsUpTo(p, ph.c).at : 0; }
 function checkRival() {
   if (!st.me || LOCAL || !loaded.G || !loaded.B) return;
+  if (st.me === 'E') return;
+  eduEvents();
   const me = st.me, ot = OTHER[me], doc = docs[ot] || {}, L = doc.log || {}, now = Date.now();
   const sk = 'spartan_seen_' + me, seen = lsGet(sk, null);
   if (seen === null) { lsSet(sk, now); lsSet('spartan_at_' + me, curAtrasos(ot)); return; }
@@ -1567,6 +1798,14 @@ document.addEventListener('click', e => {
   if (el.tagName === 'SELECT') return;
   if (act === 'loginsel') { st.loginSel = v; st.err.login = ''; render(); setTimeout(() => { const i = document.getElementById('pin'); if (i) i.focus(); }, 30); }
   else if (act === 'logout') { st.me = null; st.loginSel = null; lsSet('spartan_me', null); render(); }
+  else if (act === 'ecat') { st.ecat = v; render(); }
+  else if (act === 'edel') { mutate(d => { d.free = (d.free || []).filter(x => String(x.ts) !== v); }); }
+  else if (act === 'dpcalc') {
+    const k = el.dataset.k, km = +String((document.getElementById('ck-' + k) || {}).value || '').replace(',', '.'), pc = +String((document.getElementById('cp-' + k) || {}).value || '').replace(',', '.').replace('%', '');
+    if (!(km > 0 && km < 60) || !(pc > 0 && pc <= 40)) { toast('Pon los km (ej. 3) y la pendiente en % (ej. 15).'); return; }
+    const m = dplusCinta(km, pc), i = document.getElementById('v-' + k); if (i) i.value = m;
+    toast(`${String(km).replace('.', ',')} km al ${String(pc).replace('.', ',')} % = ${m} m de desnivel`);
+  }
   else if (act === 'optlv') { st.optLv = +v; render(); }
   else if (act === 'optdone') {
     const ph = phase(todayDi()), r = +(document.getElementById('op-r-' + v) || {}).value;
@@ -1609,6 +1848,7 @@ document.addEventListener('submit', e => {
     else { st.err.login = 'PIN incorrecto.'; render(); }
     return;
   }
+  if (kind === 'edu') { const err = eduSubmit(val); st.err.edu = err; if (err) render(); return; }
   if (kind === 'pique') {
     const el = document.getElementById('pq-txt'), txt = el ? el.value.replace(/\s+/g, ' ').trim().slice(0, 140) : '';
     if (!txt) { st.err.pique = 'Escribe algo antes de enviar.'; render(); return; }
@@ -1621,7 +1861,8 @@ document.addEventListener('submit', e => {
     const k = f.dataset.k, ses = sessionFor(st.me, k), di = +val('d-' + k), r = +val('r-' + k);
     let v = null, err = '';
     if (ses.m === 'pace' || ses.m === 'rep' || ses.m === 'time') { v = wv('v-' + k); if (v == null || v <= 0) err = 'Elige el tiempo con la rueda.'; }
-    else if (ses.m === 'reps' || ses.m === 'dplus') { const s = val('v-' + k); v = s === '' ? NaN : Math.round(+s); if (!(v >= 0) || v > 20000) err = 'Pon un número válido.'; }
+    else if (ses.m === 'reps' || ses.m === 'dplus') { const s = val('v-' + k); v = s === '' ? NaN : Math.round(+s); if (!(v >= 0) || v > 20000) err = 'Pon un número válido.';
+      else if (ses.m === 'dplus' && v > (ses.special ? 3000 : k === 't:t3' ? 1200 : Math.max(1500, (ses.tgt || 0) * 2.5))) err = `¿${v} m? Es demasiado para esta sesión. Si fue en cinta, usa la calculadora: 3 km al 15 % ≈ 445 m.`; }
     else if (ses.m === 'multi') {
       v = {}; for (const x of ['flex', 'sent', 'dom', 'colg', 'plan']) { const s = val('v-' + k + '-' + x); const n = s === '' ? NaN : Math.round(+s); if (!(n >= 0) || n > 1000) err = 'Rellena todas las marcas con números.'; v[x] = n; }
       const bt = wv('v-' + k + '-burp'); if (bt == null || bt <= 0) err = err || 'Elige el tiempo de los 30 burpees con la rueda.'; v.burp = bt;
@@ -1674,7 +1915,7 @@ document.addEventListener('submit', e => {
 /* ===== Arranque ===== */
 (function boot() {
   const me = lsGet('spartan_me', null);
-  if (me === 'G' || me === 'B') st.me = me;
+  if (me === 'G' || me === 'B' || me === 'E') st.me = me;
   render();
   initDb();
 })();
